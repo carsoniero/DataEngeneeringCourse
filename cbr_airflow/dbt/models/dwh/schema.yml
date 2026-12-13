@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: dim_currency_scd2
+    description: "История атрибутов валют (SCD2). Границы версий задаёт бизнес-дата date_req."
+    columns:
+      - name: currency_key
+        description: Суррогатный ключ версии, md5(char_code|valid_from).
+        data_tests: [unique, not_null]
+      - name: char_code
+        data_tests: [not_null]
+      - name: valid_from
+        data_tests: [not_null]
+      - name: valid_to
+        data_tests: [not_null]
+      - name: is_current
+        data_tests: [not_null]
+
+  - name: fct_currency_rate_daily
+    description: "Курсы валют по датам. Инкрементальная модель."
+    columns:
+      - name: rate_key
+        data_tests: [unique, not_null]
+      - name: value
+        data_tests: [not_null]
+
+  - name: rate_enriched
+    description: "Курс + версия справочника, действовавшая на дату курса."

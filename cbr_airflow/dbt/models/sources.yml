@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: cbr
+    description: Слой CLEAN, который заполняет Airflow (инкрементальный upsert из RAW).
+    schema: cbr
+    tables:
+      - name: valute_course
+        description: "Курсы валют ЦБ: одна строка на (дата курсов, валюта)."
+        columns:
+          - name: date_req
+            description: Дата, на которую ЦБ установил курсы (бизнес-время).
+            data_tests: [not_null]
+          - name: char_code
+            data_tests: [not_null]
+          - name: value
+            data_tests: [not_null]

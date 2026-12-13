@@ -1,0 +1,11 @@
+# Секреты и локальные настройки
+.env
+dags/.env
+
+# Служебное
+logs/*
+!logs/.gitkeep
+__pycache__/
+*.pyc
+.pytest_cache/
+venv

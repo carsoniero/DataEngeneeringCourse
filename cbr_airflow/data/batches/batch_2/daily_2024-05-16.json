@@ -1,0 +1,53 @@
+{
+  "Date": "2024-05-16T11:30:00+03:00",
+  "PreviousDate": "2024-05-15T11:30:00+03:00",
+  "PreviousURL": "//www.cbr-xml-daily.ru/archive/placeholder/daily_json.js",
+  "Timestamp": "2024-05-16T08:00:00+03:00",
+  "Valute": {
+    "USD": {
+      "ID": "R01235",
+      "NumCode": "840",
+      "CharCode": "USD",
+      "Nominal": 1,
+      "Name": "Доллар США",
+      "Value": 90.8123,
+      "Previous": 90.7123
+    },
+    "EUR": {
+      "ID": "R01239",
+      "NumCode": "978",
+      "CharCode": "EUR",
+      "Nominal": 1,
+      "Name": "Евро",
+      "Value": 98.3321,
+      "Previous": 98.2321
+    },
+    "CNY": {
+      "ID": "R01375",
+      "NumCode": "156",
+      "CharCode": "CNY",
+      "Nominal": 1,
+      "Name": "Китайский юань",
+      "Value": 12.55,
+      "Previous": 12.45
+    },
+    "JPY": {
+      "ID": "R01820",
+      "NumCode": "392",
+      "CharCode": "JPY",
+      "Nominal": 100,
+      "Name": "Японских иен",
+      "Value": 58.39,
+      "Previous": 58.29
+    },
+    "KZT": {
+      "ID": "R01335",
+      "NumCode": "398",
+      "CharCode": "KZT",
+      "Nominal": 100,
+      "Name": "Казахстанских тенге",
+      "Value": 20.4012,
+      "Previous": 20.3012
+    }
+  }
+}

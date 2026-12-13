@@ -1,0 +1,239 @@
+====================================================================================================
+##### run1_batch_1
+====================================================================================================
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=start, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083325
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=init_schemas, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083325
+INFO - Граница загрузки: не задана, первая загрузка
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=read_watermark, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083325
+INFO - Пакетов к чтению: 3
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=list_source_items, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083325
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:25.383170+00:00, map_index=0, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:25.383170+00:00, map_index=1, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:25.383170+00:00, map_index=2, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - План: {'files_seen': 3, 'unchanged': 0, 'new_dates': 3, 'late_dates': 0, 'revised_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=plan_changes, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - RAW: записано новых версий: 3
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=load_raw, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - Вставлено: 15, обновлено: 0, удалено: 0 (дат применено: 3)
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=apply_clean, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - Проверка пройдена: {'duplicate_keys': 0, 'pending_versions': 0, 'mismatched_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=verify_clean, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - Прогресс сохранён: граница=2024-05-16, итоги запуска: {'files_seen': 3, 'unchanged': 0, 'new_dates': 3, 'late_dates': 0, 'revised_dates': 0, 'raw_inserted': 3, 'clean_inserted': 15, 'clean_updated': 0, 'clean_deleted': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=save_progress, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083326
+INFO - dbt 08:33:31 Running with dbt=1.9.11
+INFO - dbt 08:33:35 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:35 1 of 1 START sql view model cbr_stg.stg_valute_course .......................... [RUN]
+INFO - dbt 08:33:35 1 of 1 OK created sql view model cbr_stg.stg_valute_course ..................... [CREATE VIEW in 0.09s]
+INFO - dbt 08:33:35 Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_staging, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083336
+INFO - dbt 08:33:38 Running with dbt=1.9.11
+INFO - dbt 08:33:38 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:38 1 of 3 START sql table model cbr_dwh.dim_currency_scd2 ......................... [RUN]
+INFO - dbt 08:33:38 2 of 3 START sql incremental model cbr_dwh.fct_currency_rate_daily ............. [RUN]
+INFO - dbt 08:33:38 2 of 3 OK created sql incremental model cbr_dwh.fct_currency_rate_daily ........ [SELECT 15 in 0.14s]
+INFO - dbt 08:33:38 1 of 3 OK created sql table model cbr_dwh.dim_currency_scd2 .................... [SELECT 5 in 0.15s]
+INFO - dbt 08:33:38 3 of 3 START sql view model cbr_dwh.rate_enriched .............................. [RUN]
+INFO - dbt 08:33:39 3 of 3 OK created sql view model cbr_dwh.rate_enriched ......................... [CREATE VIEW in 0.04s]
+INFO - dbt 08:33:39 Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_dwh, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083339
+INFO - dbt 08:33:41 Running with dbt=1.9.11
+INFO - dbt 08:33:41 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:42 Done. PASS=16 WARN=0 ERROR=0 SKIP=0 TOTAL=16
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_test, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083342
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=end, run_id=manual__2026-12-10T08:33:25.383170+00:00, execution_date=20261210T083325, start_date=, end_date=20261210T083342
+STATE: success
+
+====================================================================================================
+##### run2_batch_2
+====================================================================================================
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=start, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083342
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=init_schemas, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083342
+INFO - Граница загрузки: 2024-05-16
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=read_watermark, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083342
+INFO - Пакетов к чтению: 4
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=list_source_items, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:42.686012+00:00, map_index=1, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:42.686012+00:00, map_index=2, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:42.686012+00:00, map_index=3, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:42.686012+00:00, map_index=0, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - План: {'files_seen': 4, 'unchanged': 1, 'new_dates': 1, 'late_dates': 1, 'revised_dates': 1}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=plan_changes, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - RAW: записано новых версий: 3
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=load_raw, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - Вставлено: 10, обновлено: 1, удалено: 1 (дат применено: 3)
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=apply_clean, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - Проверка пройдена: {'duplicate_keys': 0, 'pending_versions': 0, 'mismatched_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=verify_clean, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083343
+INFO - Прогресс сохранён: граница=2024-05-17, итоги запуска: {'files_seen': 4, 'unchanged': 1, 'new_dates': 1, 'late_dates': 1, 'revised_dates': 1, 'raw_inserted': 3, 'clean_inserted': 10, 'clean_updated': 1, 'clean_deleted': 1}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=save_progress, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083344
+INFO - dbt 08:33:45 Running with dbt=1.9.11
+INFO - dbt 08:33:46 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:46 1 of 1 START sql view model cbr_stg.stg_valute_course .......................... [RUN]
+INFO - dbt 08:33:46 1 of 1 OK created sql view model cbr_stg.stg_valute_course ..................... [CREATE VIEW in 0.09s]
+INFO - dbt 08:33:46 Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_staging, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083346
+INFO - dbt 08:33:48 Running with dbt=1.9.11
+INFO - dbt 08:33:49 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:49 1 of 3 START sql table model cbr_dwh.dim_currency_scd2 ......................... [RUN]
+INFO - dbt 08:33:49 2 of 3 START sql incremental model cbr_dwh.fct_currency_rate_daily ............. [RUN]
+INFO - dbt 08:33:49 1 of 3 OK created sql table model cbr_dwh.dim_currency_scd2 .................... [SELECT 5 in 0.29s]
+INFO - dbt 08:33:49 2 of 3 OK created sql incremental model cbr_dwh.fct_currency_rate_daily ........ [INSERT 0 24 in 0.30s]
+INFO - dbt 08:33:49 3 of 3 START sql view model cbr_dwh.rate_enriched .............................. [RUN]
+INFO - dbt 08:33:49 3 of 3 OK created sql view model cbr_dwh.rate_enriched ......................... [CREATE VIEW in 0.05s]
+INFO - dbt 08:33:49 Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_dwh, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083350
+INFO - dbt 08:33:51 Running with dbt=1.9.11
+INFO - dbt 08:33:52 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:53 Done. PASS=16 WARN=0 ERROR=0 SKIP=0 TOTAL=16
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_test, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083353
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=end, run_id=manual__2026-12-10T08:33:42.686012+00:00, execution_date=20261210T083342, start_date=, end_date=20261210T083353
+STATE: success
+
+====================================================================================================
+##### run3_batch_2
+====================================================================================================
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=start, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=init_schemas, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - Граница загрузки: 2024-05-17
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=read_watermark, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - Пакетов к чтению: 4
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=list_source_items, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:53.493213+00:00, map_index=0, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:53.493213+00:00, map_index=1, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:53.493213+00:00, map_index=2, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:33:53.493213+00:00, map_index=3, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - План: {'files_seen': 4, 'unchanged': 4, 'new_dates': 0, 'late_dates': 0, 'revised_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=plan_changes, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083353
+INFO - RAW: записано новых версий: 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=load_raw, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083354
+INFO - Вставлено: 0, обновлено: 0, удалено: 0 (дат применено: 0)
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=apply_clean, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083354
+INFO - Проверка пройдена: {'duplicate_keys': 0, 'pending_versions': 0, 'mismatched_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=verify_clean, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083354
+INFO - Прогресс сохранён: граница=2024-05-17, итоги запуска: {'files_seen': 4, 'unchanged': 4, 'new_dates': 0, 'late_dates': 0, 'revised_dates': 0, 'raw_inserted': 0, 'clean_inserted': 0, 'clean_updated': 0, 'clean_deleted': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=save_progress, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083354
+INFO - dbt 08:33:55 Running with dbt=1.9.11
+INFO - dbt 08:33:56 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:56 1 of 1 START sql view model cbr_stg.stg_valute_course .......................... [RUN]
+INFO - dbt 08:33:56 1 of 1 OK created sql view model cbr_stg.stg_valute_course ..................... [CREATE VIEW in 0.09s]
+INFO - dbt 08:33:56 Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_staging, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083356
+INFO - dbt 08:33:58 Running with dbt=1.9.11
+INFO - dbt 08:33:59 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:33:59 1 of 3 START sql table model cbr_dwh.dim_currency_scd2 ......................... [RUN]
+INFO - dbt 08:33:59 2 of 3 START sql incremental model cbr_dwh.fct_currency_rate_daily ............. [RUN]
+INFO - dbt 08:33:59 1 of 3 OK created sql table model cbr_dwh.dim_currency_scd2 .................... [SELECT 5 in 0.22s]
+INFO - dbt 08:33:59 2 of 3 OK created sql incremental model cbr_dwh.fct_currency_rate_daily ........ [INSERT 0 11 in 0.22s]
+INFO - dbt 08:33:59 3 of 3 START sql view model cbr_dwh.rate_enriched .............................. [RUN]
+INFO - dbt 08:33:59 3 of 3 OK created sql view model cbr_dwh.rate_enriched ......................... [CREATE VIEW in 0.04s]
+INFO - dbt 08:33:59 Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_dwh, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083359
+INFO - dbt 08:34:01 Running with dbt=1.9.11
+INFO - dbt 08:34:02 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:34:02 Done. PASS=16 WARN=0 ERROR=0 SKIP=0 TOTAL=16
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_test, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083403
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=end, run_id=manual__2026-12-10T08:33:53.493213+00:00, execution_date=20261210T083353, start_date=, end_date=20261210T083403
+STATE: success
+
+====================================================================================================
+##### run4_batch_3
+====================================================================================================
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=start, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083403
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=init_schemas, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083403
+INFO - Граница загрузки: 2024-05-17
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=read_watermark, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083403
+INFO - Пакетов к чтению: 2
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=list_source_items, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083403
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:34:03.211376+00:00, map_index=1, execution_date=20261210T083403, start_date=, end_date=20261210T083403
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:34:03.211376+00:00, map_index=0, execution_date=20261210T083403, start_date=, end_date=20261210T083403
+INFO - План: {'files_seen': 2, 'unchanged': 0, 'new_dates': 2, 'late_dates': 0, 'revised_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=plan_changes, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083404
+INFO - RAW: записано новых версий: 2
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=load_raw, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083404
+INFO - Вставлено: 12, обновлено: 0, удалено: 0 (дат применено: 2)
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=apply_clean, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083404
+INFO - Проверка пройдена: {'duplicate_keys': 0, 'pending_versions': 0, 'mismatched_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=verify_clean, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083404
+INFO - Прогресс сохранён: граница=2024-05-21, итоги запуска: {'files_seen': 2, 'unchanged': 0, 'new_dates': 2, 'late_dates': 0, 'revised_dates': 0, 'raw_inserted': 2, 'clean_inserted': 12, 'clean_updated': 0, 'clean_deleted': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=save_progress, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083404
+INFO - dbt 08:34:05 Running with dbt=1.9.11
+INFO - dbt 08:34:06 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:34:06 1 of 1 START sql view model cbr_stg.stg_valute_course .......................... [RUN]
+INFO - dbt 08:34:06 1 of 1 OK created sql view model cbr_stg.stg_valute_course ..................... [CREATE VIEW in 0.11s]
+INFO - dbt 08:34:06 Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_staging, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083407
+INFO - dbt 08:34:08 Running with dbt=1.9.11
+INFO - dbt 08:34:09 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:34:09 1 of 3 START sql table model cbr_dwh.dim_currency_scd2 ......................... [RUN]
+INFO - dbt 08:34:09 2 of 3 START sql incremental model cbr_dwh.fct_currency_rate_daily ............. [RUN]
+INFO - dbt 08:34:09 1 of 3 OK created sql table model cbr_dwh.dim_currency_scd2 .................... [SELECT 7 in 0.30s]
+INFO - dbt 08:34:09 2 of 3 OK created sql incremental model cbr_dwh.fct_currency_rate_daily ........ [INSERT 0 23 in 0.31s]
+INFO - dbt 08:34:09 3 of 3 START sql view model cbr_dwh.rate_enriched .............................. [RUN]
+INFO - dbt 08:34:09 3 of 3 OK created sql view model cbr_dwh.rate_enriched ......................... [CREATE VIEW in 0.06s]
+INFO - dbt 08:34:10 Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_dwh, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083410
+INFO - dbt 08:34:11 Running with dbt=1.9.11
+INFO - dbt 08:34:12 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:34:13 Done. PASS=16 WARN=0 ERROR=0 SKIP=0 TOTAL=16
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_test, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083413
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=end, run_id=manual__2026-12-10T08:34:03.211376+00:00, execution_date=20261210T083403, start_date=, end_date=20261210T083413
+STATE: success
+
+====================================================================================================
+##### run5_batch_3
+====================================================================================================
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=start, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083413
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=init_schemas, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083413
+INFO - Граница загрузки: 2024-05-21
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=read_watermark, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083413
+INFO - Пакетов к чтению: 2
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=list_source_items, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083413
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:34:13.624176+00:00, map_index=0, execution_date=20261210T083413, start_date=, end_date=20261210T083413
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=fetch_item, run_id=manual__2026-12-10T08:34:13.624176+00:00, map_index=1, execution_date=20261210T083413, start_date=, end_date=20261210T083413
+INFO - План: {'files_seen': 2, 'unchanged': 2, 'new_dates': 0, 'late_dates': 0, 'revised_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=plan_changes, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083414
+INFO - RAW: записано новых версий: 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=load_raw, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083414
+INFO - Вставлено: 0, обновлено: 0, удалено: 0 (дат применено: 0)
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=apply_clean, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083414
+INFO - Проверка пройдена: {'duplicate_keys': 0, 'pending_versions': 0, 'mismatched_dates': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=verify_clean, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083414
+INFO - Прогресс сохранён: граница=2024-05-21, итоги запуска: {'files_seen': 2, 'unchanged': 2, 'new_dates': 0, 'late_dates': 0, 'revised_dates': 0, 'raw_inserted': 0, 'clean_inserted': 0, 'clean_updated': 0, 'clean_deleted': 0}
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=save_progress, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083414
+INFO - dbt 08:34:16 Running with dbt=1.9.11
+INFO - dbt 08:34:16 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:34:16 1 of 1 START sql view model cbr_stg.stg_valute_course .......................... [RUN]
+INFO - dbt 08:34:16 1 of 1 OK created sql view model cbr_stg.stg_valute_course ..................... [CREATE VIEW in 0.13s]
+INFO - dbt 08:34:16 Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_staging, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083417
+INFO - dbt 08:34:19 Running with dbt=1.9.11
+INFO - dbt 08:34:19 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:34:19 1 of 3 START sql table model cbr_dwh.dim_currency_scd2 ......................... [RUN]
+INFO - dbt 08:34:19 2 of 3 START sql incremental model cbr_dwh.fct_currency_rate_daily ............. [RUN]
+INFO - dbt 08:34:19 1 of 3 OK created sql table model cbr_dwh.dim_currency_scd2 .................... [SELECT 7 in 0.25s]
+INFO - dbt 08:34:19 2 of 3 OK created sql incremental model cbr_dwh.fct_currency_rate_daily ........ [INSERT 0 12 in 0.26s]
+INFO - dbt 08:34:19 3 of 3 START sql view model cbr_dwh.rate_enriched .............................. [RUN]
+INFO - dbt 08:34:19 3 of 3 OK created sql view model cbr_dwh.rate_enriched ......................... [CREATE VIEW in 0.05s]
+INFO - dbt 08:34:20 Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_run_dwh, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083420
+INFO - dbt 08:34:21 Running with dbt=1.9.11
+INFO - dbt 08:34:22 Found 4 models, 16 data tests, 1 source, 479 macros
+INFO - dbt 08:34:23 Done. PASS=16 WARN=0 ERROR=0 SKIP=0 TOTAL=16
+INFO - Command exited with return code 0
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=dbt_test, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083423
+INFO - Marking task as SUCCESS. dag_id=cbr_rates_incremental, task_id=end, run_id=manual__2026-12-10T08:34:13.624176+00:00, execution_date=20261210T083413, start_date=, end_date=20261210T083423
+STATE: success
