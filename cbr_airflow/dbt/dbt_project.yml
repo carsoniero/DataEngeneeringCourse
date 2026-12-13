@@ -1,0 +1,20 @@
+name: cbr_dbt
+version: "1.0.0"
+config-version: 2
+profile: cbr_dbt
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"            # в Docker переопределяется переменной DBT_TARGET_PATH
+clean-targets: ["target"]
+
+models:
+  cbr_dbt:
+    staging:
+      +materialized: view        # лёгкая переименовывающая обёртка над CLEAN, данные не дублируем
+      +schema: cbr_stg
+      +tags: ["staging"]
+    dwh:
+      +schema: cbr_dwh
+      +tags: ["dwh"]

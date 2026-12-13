@@ -1,0 +1,14 @@
+# Параметры подключения берутся из переменных окружения. В DAG их выставляет BashOperator из Airflow
+# Connection cbr_warehouse, поэтому ни логина, ни пароля в репозитории нет.
+cbr_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DBT_HOST') }}"
+      port: "{{ env_var('DBT_PORT', '5432') | as_number }}"
+      user: "{{ env_var('DBT_USER') }}"
+      password: "{{ env_var('DBT_PASSWORD') }}"
+      dbname: "{{ env_var('DBT_DBNAME') }}"
+      schema: cbr_dwh
+      threads: 2

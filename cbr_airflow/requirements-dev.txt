@@ -1,0 +1,5 @@
+# Нужно только для запуска тестов вне Docker. Сам Airflow в Docker ничего доустанавливать не требует.
+pytest>=7.0
+psycopg2-binary>=2.9
+requests>=2.31
+python-dotenv>=1.0
