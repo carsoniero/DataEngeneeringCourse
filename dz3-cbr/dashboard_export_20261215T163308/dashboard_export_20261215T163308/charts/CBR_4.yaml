@@ -1,0 +1,60 @@
+slice_name: "CBR: \u0418\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0435 \u0441 \u043D\
+  \u0430\u0447\u0430\u043B\u0430 \u0433\u043E\u0434\u0430 \u043F\u043E \u0432\u0430\
+  \u043B\u044E\u0442\u0430\u043C, %"
+description: "\u0421\u0440\u0430\u0432\u043D\u0435\u043D\u0438\u0435 \u0432\u0430\u043B\
+  \u044E\u0442: \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0435 \u043A\u0443\
+  \u0440\u0441\u0430 \u0441 \u043D\u0430\u0447\u0430\u043B\u0430 \u0433\u043E\u0434\
+  \u0430, %. \u041D\u0435 \u0437\u0430\u0432\u0438\u0441\u0438\u0442 \u043E\u0442\
+  \ \u0444\u0438\u043B\u044C\u0442\u0440\u043E\u0432."
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  x_axis: currency_code
+  x_axis_force_categorical: true
+  metrics:
+  - expressionType: SQL
+    sqlExpression: MAX(chg_ytd_pct)
+    label: "\u0418\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0435 \u0441 \u043D\u0430\
+      \u0447\u0430\u043B\u0430 \u0433\u043E\u0434\u0430, %"
+    hasCustomLabel: true
+  groupby: []
+  adhoc_filters: []
+  order_desc: true
+  row_limit: 100
+  orientation: vertical
+  show_legend: false
+  y_axis_format: ',.2f'
+  y_axis_title: "% \u0441 \u043D\u0430\u0447\u0430\u043B\u0430 \u0433\u043E\u0434\u0430"
+  x_axis_title: "\u0412\u0430\u043B\u044E\u0442\u0430"
+  show_value: true
+  comparison_type: values
+  annotation_layers: []
+  seriesType: bar
+  viz_type: echarts_timeseries_bar
+  datasource: 1__table
+query_context: '{"datasource": {"id": 1, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"having": "", "where": ""}, "applied_time_extras": {},
+  "columns": [{"columnType": "BASE_AXIS", "sqlExpression": "currency_code", "label":
+  "currency_code", "expressionType": "SQL"}], "metrics": [{"expressionType": "SQL",
+  "sqlExpression": "MAX(chg_ytd_pct)", "label": "\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435
+  \u0441 \u043d\u0430\u0447\u0430\u043b\u0430 \u0433\u043e\u0434\u0430, %", "hasCustomLabel":
+  true}], "annotation_layers": [], "series_limit": 0, "order_desc": true, "url_params":
+  {}, "custom_params": {}, "custom_form_data": {}, "row_limit": 100, "post_processing":
+  [{"operation": "pivot", "options": {"index": ["currency_code"], "columns": [], "aggregates":
+  {"\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435 \u0441 \u043d\u0430\u0447\u0430\u043b\u0430
+  \u0433\u043e\u0434\u0430, %": {"operator": "mean"}}, "drop_missing_columns": false}},
+  {"operation": "flatten"}]}], "form_data": {"x_axis": "currency_code", "x_axis_force_categorical":
+  true, "metrics": [{"expressionType": "SQL", "sqlExpression": "MAX(chg_ytd_pct)",
+  "label": "\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435 \u0441 \u043d\u0430\u0447\u0430\u043b\u0430
+  \u0433\u043e\u0434\u0430, %", "hasCustomLabel": true}], "groupby": [], "adhoc_filters":
+  [], "order_desc": true, "row_limit": 100, "orientation": "vertical", "show_legend":
+  false, "y_axis_format": ",.2f", "y_axis_title": "% \u0441 \u043d\u0430\u0447\u0430\u043b\u0430
+  \u0433\u043e\u0434\u0430", "x_axis_title": "\u0412\u0430\u043b\u044e\u0442\u0430",
+  "show_value": true, "comparison_type": "values", "annotation_layers": [], "seriesType":
+  "bar", "viz_type": "echarts_timeseries_bar", "datasource": "1__table"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 525725cf-c726-4aea-a01a-db034824b203
+version: 1.0.0
+dataset_uuid: 8ac41499-38be-4ef9-9a66-1f6a9806c51f

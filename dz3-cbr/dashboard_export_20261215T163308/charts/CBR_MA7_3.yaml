@@ -1,0 +1,71 @@
+slice_name: "CBR: \u0414\u0438\u043D\u0430\u043C\u0438\u043A\u0430 \u043A\u0443\u0440\
+  \u0441\u0430 \u0438 MA7, \u0440\u0443\u0431."
+description: "\u041A\u0443\u0440\u0441 \u0438 \u0441\u043A\u043E\u043B\u044C\u0437\
+  \u044F\u0449\u0435\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\u0435 \u0437\u0430\
+  \ 7 \u0434\u0430\u0442, \u0440\u0443\u0431. \u0437\u0430 1 \u0435\u0434. \u0424\u0438\
+  \u043B\u044C\u0442\u0440\u044B: \u0432\u0430\u043B\u044E\u0442\u0430, \u043F\u0435\
+  \u0440\u0438\u043E\u0434."
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_line
+params:
+  x_axis: rate_date
+  time_grain_sqla: P1D
+  x_axis_sort_asc: true
+  metrics:
+  - expressionType: SQL
+    sqlExpression: AVG(rate_rub)
+    label: "\u041A\u0443\u0440\u0441, \u0440\u0443\u0431."
+    hasCustomLabel: true
+  - expressionType: SQL
+    sqlExpression: AVG(ma7_rub)
+    label: "MA7, \u0440\u0443\u0431."
+    hasCustomLabel: true
+  groupby: []
+  adhoc_filters: []
+  order_desc: true
+  row_limit: 10000
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  zoomable: true
+  rich_tooltip: true
+  y_axis_format: ',.2f'
+  y_axis_title: "\u0440\u0443\u0431. \u0437\u0430 1 \u0435\u0434."
+  x_axis_title: "\u0414\u0430\u0442\u0430"
+  y_axis_bounds:
+  - null
+  - null
+  comparison_type: values
+  annotation_layers: []
+  seriesType: line
+  markerEnabled: false
+  viz_type: echarts_timeseries_line
+  datasource: 2__table
+query_context: '{"datasource": {"id": 2, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"having": "", "where": ""}, "applied_time_extras": {},
+  "columns": [{"timeGrain": "P1D", "columnType": "BASE_AXIS", "sqlExpression": "rate_date",
+  "label": "rate_date", "expressionType": "SQL"}], "metrics": [{"expressionType":
+  "SQL", "sqlExpression": "AVG(rate_rub)", "label": "\u041a\u0443\u0440\u0441, \u0440\u0443\u0431.",
+  "hasCustomLabel": true}, {"expressionType": "SQL", "sqlExpression": "AVG(ma7_rub)",
+  "label": "MA7, \u0440\u0443\u0431.", "hasCustomLabel": true}], "annotation_layers":
+  [], "series_limit": 0, "order_desc": true, "url_params": {}, "custom_params": {},
+  "custom_form_data": {}, "row_limit": 10000, "post_processing": [{"operation": "pivot",
+  "options": {"index": ["rate_date"], "columns": [], "aggregates": {"\u041a\u0443\u0440\u0441,
+  \u0440\u0443\u0431.": {"operator": "mean"}, "MA7, \u0440\u0443\u0431.": {"operator":
+  "mean"}}, "drop_missing_columns": false}}, {"operation": "flatten"}]}], "form_data":
+  {"x_axis": "rate_date", "time_grain_sqla": "P1D", "x_axis_sort_asc": true, "metrics":
+  [{"expressionType": "SQL", "sqlExpression": "AVG(rate_rub)", "label": "\u041a\u0443\u0440\u0441,
+  \u0440\u0443\u0431.", "hasCustomLabel": true}, {"expressionType": "SQL", "sqlExpression":
+  "AVG(ma7_rub)", "label": "MA7, \u0440\u0443\u0431.", "hasCustomLabel": true}], "groupby":
+  [], "adhoc_filters": [], "order_desc": true, "row_limit": 10000, "show_legend":
+  true, "legendType": "scroll", "legendOrientation": "top", "zoomable": true, "rich_tooltip":
+  true, "y_axis_format": ",.2f", "y_axis_title": "\u0440\u0443\u0431. \u0437\u0430
+  1 \u0435\u0434.", "x_axis_title": "\u0414\u0430\u0442\u0430", "y_axis_bounds": [null,
+  null], "comparison_type": "values", "annotation_layers": [], "seriesType": "line",
+  "markerEnabled": false, "viz_type": "echarts_timeseries_line", "datasource": "2__table"},
+  "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 7dcaa46d-3b29-4576-92e5-5f411abd222f
+version: 1.0.0
+dataset_uuid: 3fc1d251-33b0-4b2e-936d-c81ef25dc9e4

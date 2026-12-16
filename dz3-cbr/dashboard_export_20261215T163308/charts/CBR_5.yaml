@@ -1,0 +1,52 @@
+slice_name: "CBR: \u0421\u0432\u043E\u0434\u043A\u0430 \u043F\u043E \u0432\u0430\u043B\
+  \u044E\u0442\u0430\u043C"
+description: "\u0412\u0441\u0435 \u043F\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\
+  \u0438 fx_scorecard \u043F\u043E \u0432\u0430\u043B\u044E\u0442\u0430\u043C. \u0415\
+  \u0434\u0438\u043D\u0438\u0446\u044B: *_rub - \u0440\u0443\u0431., *_pct - %, obs_30d\
+  \ - \u0448\u0442."
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  query_mode: raw
+  all_columns:
+  - currency_code
+  - currency_name
+  - as_of_date
+  - last_rate_rub
+  - last_change_pct
+  - chg_7d_pct
+  - chg_30d_pct
+  - chg_ytd_pct
+  - chg_1y_pct
+  - min_52w_rub
+  - max_52w_rub
+  - pos_in_range_pct
+  - volatility_30d_pct
+  - obs_30d
+  adhoc_filters: []
+  row_limit: 1000
+  order_desc: true
+  include_search: false
+  page_length: 0
+  show_cell_bars: false
+  color_pn: false
+  viz_type: table
+  datasource: 1__table
+query_context: '{"datasource": {"id": 1, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"having": "", "where": ""}, "applied_time_extras": {},
+  "columns": ["currency_code", "currency_name", "as_of_date", "last_rate_rub", "last_change_pct",
+  "chg_7d_pct", "chg_30d_pct", "chg_ytd_pct", "chg_1y_pct", "min_52w_rub", "max_52w_rub",
+  "pos_in_range_pct", "volatility_30d_pct", "obs_30d"], "metrics": [], "annotation_layers":
+  [], "series_limit": 0, "order_desc": true, "url_params": {}, "custom_params": {},
+  "custom_form_data": {}, "orderby": [["currency_code", true]], "row_limit": 1000}],
+  "form_data": {"query_mode": "raw", "all_columns": ["currency_code", "currency_name",
+  "as_of_date", "last_rate_rub", "last_change_pct", "chg_7d_pct", "chg_30d_pct", "chg_ytd_pct",
+  "chg_1y_pct", "min_52w_rub", "max_52w_rub", "pos_in_range_pct", "volatility_30d_pct",
+  "obs_30d"], "adhoc_filters": [], "row_limit": 1000, "order_desc": true, "include_search":
+  false, "page_length": 0, "show_cell_bars": false, "color_pn": false, "viz_type":
+  "table", "datasource": "1__table"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 9352bcfd-fc8f-423f-93ca-d0cdf6b5558f
+version: 1.0.0
+dataset_uuid: 8ac41499-38be-4ef9-9a66-1f6a9806c51f

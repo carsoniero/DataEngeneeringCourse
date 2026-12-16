@@ -1,0 +1,126 @@
+table_name: fx_daily
+main_dttm_col: rate_date
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: cbr
+schema: mart
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 3fc1d251-33b0-4b2e-936d-c81ef25dc9e4
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: change_pct
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC(10, 4)
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: ma7_rub
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC(16, 6)
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: prev_rate_rub
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC(16, 6)
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: change_abs
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC(16, 6)
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: rate_rub
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC(16, 6)
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: rate_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: currency_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: currency_code
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+version: 1.0.0
+database_uuid: 0672a36f-ea13-413a-a934-f966b3326a04

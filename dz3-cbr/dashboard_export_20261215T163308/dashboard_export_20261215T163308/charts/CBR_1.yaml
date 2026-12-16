@@ -1,0 +1,42 @@
+slice_name: "CBR: \u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043A\u0443\
+  \u0440\u0441, \u0440\u0443\u0431."
+description: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043A\u0443\u0440\
+  \u0441 \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u043E\u0439 \u0432\u0430\u043B\
+  \u044E\u0442\u044B, \u0440\u0443\u0431. \u0437\u0430 1 \u0435\u0434\u0438\u043D\u0438\
+  \u0446\u0443 (\u043D\u043E\u043C\u0438\u043D\u0430\u043B \u0443\u0447\u0442\u0451\
+  \u043D). \u0424\u0438\u043B\u044C\u0442\u0440: \u0432\u0430\u043B\u044E\u0442\u0430\
+  ."
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  metric:
+    expressionType: SQL
+    sqlExpression: MAX(last_rate_rub)
+    label: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043A\u0443\u0440\
+      \u0441, \u0440\u0443\u0431."
+    hasCustomLabel: true
+  adhoc_filters: []
+  y_axis_format: ',.4f'
+  subheader: "\u0440\u0443\u0431. \u0437\u0430 1 \u0435\u0434. \u0432\u0430\u043B\u044E\
+    \u0442\u044B"
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  viz_type: big_number_total
+  datasource: 1__table
+query_context: '{"datasource": {"id": 1, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"having": "", "where": ""}, "applied_time_extras": {},
+  "columns": [], "metrics": [{"expressionType": "SQL", "sqlExpression": "MAX(last_rate_rub)",
+  "label": "\u041f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0439 \u043a\u0443\u0440\u0441,
+  \u0440\u0443\u0431.", "hasCustomLabel": true}], "annotation_layers": [], "series_limit":
+  0, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}}], "form_data": {"metric": {"expressionType": "SQL", "sqlExpression": "MAX(last_rate_rub)",
+  "label": "\u041f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0439 \u043a\u0443\u0440\u0441,
+  \u0440\u0443\u0431.", "hasCustomLabel": true}, "adhoc_filters": [], "y_axis_format":
+  ",.4f", "subheader": "\u0440\u0443\u0431. \u0437\u0430 1 \u0435\u0434. \u0432\u0430\u043b\u044e\u0442\u044b",
+  "header_font_size": 0.4, "subheader_font_size": 0.15, "viz_type": "big_number_total",
+  "datasource": "1__table"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 01f557fe-56ea-4ae4-a883-85ba7087105f
+version: 1.0.0
+dataset_uuid: 8ac41499-38be-4ef9-9a66-1f6a9806c51f

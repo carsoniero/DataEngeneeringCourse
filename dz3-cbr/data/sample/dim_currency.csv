@@ -1,0 +1,6 @@
+currency_code,cbr_id,currency_name,nominal
+USD,R01235,Доллар США,1
+EUR,R01239,Евро,1
+CNY,R01375,Китайский юань,1
+JPY,R01820,Японская иена,100
+KZT,R01335,Казахстанский тенге,100
